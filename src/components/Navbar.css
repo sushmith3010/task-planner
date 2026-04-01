@@ -1,0 +1,54 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: cadetblue;
+}
+
+.logo{
+    width: 30%;
+}
+
+.logo .log{
+ flex-direction: row;
+ display: flex;
+ /* background-color: blue; */
+ width: 100%;
+ padding: 20px;
+ height: 20px;
+ justify-content: flex-start;
+ align-items: center;
+}
+
+#logo-heading:hover{
+  cursor: pointer;
+}
+
+.flex{
+    display: flex;
+    flex-direction: row;
+    /* background-color: antiquewhite; */
+    justify-content: flex-end;
+    gap: 18px;
+    padding: 20px;
+    padding-right: 70px;
+    height: 20px;
+    width: 70%;
+    align-items: center;
+}
+
+#home:hover{
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+
+
+#tasks:hover{
+    cursor: pointer;
+    font-weight: bolder;
+}
+
+li{
+    list-style: none;
+}
